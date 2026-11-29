@@ -15,7 +15,7 @@ I like spending time exploring broadly — especially AI applied to **biomedical
 
 ### Research & Competition
 
-- **Research Mentee – Fulbright 2025 STEM Mentorship Program** *(Jan 2025 – Present)* — Collaborated with mentors from VNU International School on Computer Vision & Explainable AI (XAI).
+- **Student Researcher – Fulbright 2025 STEM Mentorship Program** *(Jan 2025 – Present)* — Collaborated with mentors from VNU International School on Computer Vision & Explainable AI (XAI).
   - Co-authored *"An Explainable YOLOv9 Framework for Strawberry Disease Detection"* (Quang-Anh Nguyen-Duc, Dinh-Thai Kim, Phuong Vu Ha, Lai Ly Thuy Tien, Tue Dang Vo), accepted at **AICI 2027** (Scopus-indexed; presentation scheduled for January 2027).
   - Extended the **VNStr** object detection dataset by annotating **1,614 bounding boxes** across **1,000 images** covering **5 disease classes**.
   - Evaluated **YOLOv9c** alongside baseline architectures (**YOLOv8**, **RT-DETR**, **Faster R-CNN**, **ResNet101**), integrated **Grad-CAM** for model interpretability, and developed an interactive **Gradio** web prototype.
